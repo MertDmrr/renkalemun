@@ -43,6 +43,12 @@ Oyunlaştırma Final Projesi · **Mert Demir** · 2506127004
 - **Hikaye:** 3 sekans (Renksiz Manken, Ünlü Tablolar Galerisi, Renk Ustası)
 - Ana menü, bölüm seçimi, oyun, duraklatma ve sonuç ekranları; müzik ve ses efektleri, ses aç/kapa ve ses seviyesi
 
+## Belgeler
+
+- Oyun Tasarım Belgesi (GDD): [PDF](Belgeler/Renkalemun_GDD.pdf) · [Word](Belgeler/Renkalemun_GDD.docx)
+- Tanıtım videosu: [Renkalemun_Tanitim_Videosu.mp4](Belgeler/Renkalemun_Tanitim_Videosu.mp4)
+- Kullanılan kaynakların listesi: [Kaynak_Listesi.txt](Belgeler/Kaynak_Listesi.txt)
+
 ## Projeyi açmak
 
 - Unity **6000.2.11f1** (Unity 6.2), 2D, Input System
@@ -61,9 +67,10 @@ Assets/_Renkalemun/
   Prefabs/UI/ yükleme ekranı, hikaye oynatıcı, bölüm/rozet kartları
   Resources/  oyun ayarları, varlık kütüphanesi, bölüm listesi
   Scenes/     MainMenu, Game (şablon), Bolumler/Bolum01..Bolum10
-  Scripts/    Core, Data, Gameplay, UI, Editor
+  Scripts/    Core, Data, Gameplay, UI, Editor, Tools (tanıtım videosu kayıt aracı)
 Assets/WebGLTemplates/Renkalemun/  oynanabilir web sayfasının tasarımı
 docs/         WebGL build (GitHub Pages bu klasörden yayınlanır)
+Belgeler/     GDD (PDF, Word), tanıtım videosu ve kaynak listesi
 ```
 
 ## Kaynaklar
