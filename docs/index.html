@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renkalemun - Renklerle Saklambaç</title>
+  <meta name="description" content="Renkalemun: Faber-Castell kalemleriyle boyan, ünlü tabloların içinde saklan, Baykuş Bilge seni bulmasın!">
+  <link rel="icon" type="image/png" href="TemplateData/favicon.png">
+  <link rel="stylesheet" href="TemplateData/style.css">
+</head>
+<body>
+  <div class="sky">
+    <span class="balloon b1"></span><span class="balloon b2"></span><span class="balloon b3"></span>
+  </div>
+
+  <header>
+    <img class="logo" src="TemplateData/logo_renkalemun.png" alt="Renkalemun - Renklerle Saklambaç">
+    <img class="rainbow" src="TemplateData/rainbow_line.png" alt="">
+    <p class="tagline">Faber-Castell kalemlerini kap, tablonun içinde saklan, <b>Baykuş Bilge</b> seni bulmasın!</p>
+  </header>
+
+  <main>
+    <img class="side renk" src="TemplateData/renk_menu.png" alt="Renk">
+    <div class="frame-wrap">
+      <div class="frame">
+        <div id="unity-container">
+          <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
+          <div id="loading">
+            <img class="load-renk" src="TemplateData/renk_menu.png" alt="">
+            <div class="load-text">Galeri hazırlanıyor... <span id="load-pct">%0</span></div>
+            <div class="load-bar"><div id="load-fill"><span class="load-pencil"></span></div></div>
+            <div class="load-tip">İpucu: Boşluk tuşu damlalıktır, tablodan renk alır.</div>
+          </div>
+          <div id="unity-warning"></div>
+        </div>
+      </div>
+      <div class="plaque">Renkalemun <span>·</span> Mert Demir, 2026</div>
+      <div class="buttons">
+        <button id="btn-full" class="pencil-btn red">Tam Ekran</button>
+        <button id="btn-how" class="pencil-btn green">Nasıl Oynanır?</button>
+      </div>
+    </div>
+    <img class="side bilge" src="TemplateData/bilge_full.png" alt="Baykuş Bilge">
+  </main>
+
+  <section id="how" class="cards">
+    <div class="card c1">
+      <div class="num">1</div>
+      <h3>Saklan</h3>
+      <p>Renk'i tablodaki bir renk alanına sürükle. 1-6 ile poz seç, Q / E ile döndür.</p>
+    </div>
+    <div class="card c2">
+      <div class="num">2</div>
+      <h3>Boya</h3>
+      <p>Kuru boya, pastel, keçeli kalem ve sulu boya ile Renk'i tablonun renklerine boya. Boşluk tuşu damlalıktır.</p>
+    </div>
+    <div class="card c3">
+      <div class="num">3</div>
+      <h3>Gizlen</h3>
+      <p>Hazırım'a bas. Baykuş Bilge büyüteciyle arar; hedefi geçersen saklandın, rozetleri topla!</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Oyunlaştırma Final Projesi · Mert Demir · 2506127004</p>
+    <p class="small">Faber-Castell adı ve logosu yalnızca eğitim amaçlı kullanılmıştır. Tablolar: Wikimedia Commons (kamu malı).</p>
+    <div class="fence"></div>
+  </footer>
+
+  <script>
+    var container = document.querySelector("#unity-container");
+    var canvas = document.querySelector("#unity-canvas");
+    var loading = document.querySelector("#loading");
+    var fill = document.querySelector("#load-fill");
+    var pct = document.querySelector("#load-pct");
+    var warningBanner = document.querySelector("#unity-warning");
+
+    function unityShowBanner(msg, type) {
+      function updateBannerVisibility() {
+        warningBanner.style.display = warningBanner.children.length ? "block" : "none";
+      }
+      var div = document.createElement("div");
+      div.innerHTML = msg;
+      warningBanner.appendChild(div);
+      if (type == "error") div.className = "error";
+      else {
+        if (type == "warning") div.className = "warn";
+        setTimeout(function () {
+          warningBanner.removeChild(div);
+          updateBannerVisibility();
+        }, 5000);
+      }
+      updateBannerVisibility();
+    }
+
+    var buildUrl = "Build";
+    var loaderUrl = buildUrl + "/WebGL.loader.js";
+    var config = {
+      arguments: [],
+      dataUrl: buildUrl + "/WebGL.data.unityweb",
+      frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
+      codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "Mert Demir",
+      productName: "Renkalemun",
+      productVersion: "1.0",
+      showBanner: unityShowBanner,
+    };
+
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      unityShowBanner("Renkalemun fare ve klavye ile oynanmak için tasarlandı; en iyi deneyim bilgisayarda.", "warning");
+    }
+
+    var gameInstance = null;
+    var script = document.createElement("script");
+    script.src = loaderUrl;
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (progress) {
+        var p = Math.round(progress * 100);
+        fill.style.width = p + "%";
+        pct.textContent = "%" + p;
+      }).then(function (unityInstance) {
+        gameInstance = unityInstance;
+        loading.classList.add("done");
+        setTimeout(function () { loading.style.display = "none"; }, 600);
+        canvas.focus();
+      }).catch(function (message) {
+        unityShowBanner(message, "error");
+      });
+    };
+    document.body.appendChild(script);
+
+    document.querySelector("#btn-full").onclick = function () {
+      if (gameInstance) gameInstance.SetFullscreen(1);
+    };
+    document.querySelector("#btn-how").onclick = function () {
+      document.querySelector("#how").scrollIntoView({ behavior: "smooth" });
+    };
+    canvas.addEventListener("mousedown", function () { canvas.focus(); });
+  </script>
+</body>
+</html>
