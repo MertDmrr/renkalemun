@@ -5,7 +5,7 @@
 <h3 align="center">Renklerle saklambaç: Faber-Castell kalemleriyle boyan, ünlü tabloların içinde saklan!</h3>
 
 <p align="center">
-  <a href="https://mertdmrr.github.io/renkalemun/"><b>▶ Tarayıcıda oyna</b></a>
+  <a href="https://mertdmrr.github.io/renkalemun/"><b>▶ Tarayıcıda oyna</b></a> · <a href="https://mertdmr.itch.io/renkalemun"><b>itch.io sayfası</b></a>
 </p>
 
 ---
