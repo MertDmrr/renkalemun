@@ -703,6 +703,10 @@ namespace Renkalemun
             var cardLayout = UIFactory.VLayout(card.gameObject, 22, 4);
             cardLayout.padding = new RectOffset(24, 24, 20, 22);
 
+            // sonuc ekraninda sirket logosu (yonerge geregi)
+            var resLogo = UIFactory.ImageOf(card.transform, "FaberCastellLogo", AssetLibrary.I.logo, Color.white);
+            UIFactory.Size(resLogo, -1, 22);
+
             resTitle = UIFactory.Display(card.transform, "Saklandın!", 32, Theme.Green);
             resTitle.name = "Baslik";
             UIFactory.Size(resTitle, -1, 40);
