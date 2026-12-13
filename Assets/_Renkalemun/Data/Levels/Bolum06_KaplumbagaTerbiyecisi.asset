@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4def867188ec4752a694c5249cfaec9, type: 3}
+  m_Name: Bolum06_KaplumbagaTerbiyecisi
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.LevelData
+  levelName: "Kaplumba\u011Fa Terbiyecisi"
+  description: 
+  painting: {fileID: 2800000, guid: 44f6b54cf5cf84e77b11cc9401900489, type: 3}
+  isFamousPainting: 1
+  artist: Osman Hamdi Bey
+  paintingTitle: "Kaplumba\u011Fa Terbiyecisi"
+  year: 1906
+  funFact: "T\xFCrk resim sanat\u0131n\u0131n en \xFCnl\xFC eserlerinden biri. Bug\xFCn
+    \u0130stanbul'daki Pera M\xFCzesi'nde sergileniyor."
+  timeLimit: 95
+  passThreshold: 0.68
+  difficulty: 4
+  characterScale: 0.8
+  sceneName: Bolum06_KaplumbagaTerbiyecisi

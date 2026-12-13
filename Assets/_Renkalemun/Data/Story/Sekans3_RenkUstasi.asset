@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2e58d6da41a642abb8df4cc5f855380, type: 3}
+  m_Name: Sekans3_RenkUstasi
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.StorySequence
+  title: "Sekans 3: Renk Ustas\u0131"
+  pages:
+  - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
+    speaker: 0
+    text: "Gece boyunca Renk, galerideki b\xFCt\xFCn tablolarda sakland\u0131. Bayku\u015F
+      Bilge her k\xF6\u015Feye b\xFCy\xFCteciyle tek tek bakt\u0131 ama onu bir kez
+      bile bulamad\u0131."
+  - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
+    speaker: 2
+    text: "Hu hu... Y\u0131llard\u0131r ebeyim, ilk kez yenildim! Bu alt\u0131n f\u0131r\xE7a
+      madalyas\u0131 art\u0131k senin. Sen ger\xE7ek bir Renk Ustas\u0131s\u0131n."
+  - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
+    speaker: 0
+    text: "Pencereden ilk g\xFCne\u015F \u0131\u015F\u0131klar\u0131 s\xFCz\xFCld\xFC.
+      Renk kendi bedenine bakt\u0131: \xDCzerindeki her renk, sakland\u0131\u011F\u0131
+      bir tablonun hat\u0131ras\u0131yd\u0131."
+  - image: {fileID: 21300000, guid: 6a4a1855b64f047ab867e6130a7cbad8, type: 3}
+    speaker: 1
+    text: "Art\u0131k biliyorum: Beyaz olmak eksik olmak de\u011Filmi\u015F. Beyaz,
+      b\xFCt\xFCn renklerin ba\u015Flad\u0131\u011F\u0131 yermi\u015F. Do\u011Fru
+      renkleri se\xE7ince insan her yere ait olabilir."
+  - image: {fileID: 21300000, guid: 6a4a1855b64f047ab867e6130a7cbad8, type: 3}
+    speaker: 0
+    text: "O sabah m\xFCzeye gelen \xE7ocuklar, at\xF6lyede yepyeni bir tablo buldu:
+      Renk'in kendi eliyle yapt\u0131\u011F\u0131 ilk resim. Sen de unutma: Herkesin
+      i\xE7inde bir renk vard\u0131r. Kalemlerini al ve kendi tablonu yap!"

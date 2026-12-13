@@ -1,0 +1,201 @@
+@font-face { font-family: "Baloo"; src: url("Baloo2-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("Nunito-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("Nunito-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+
+:root {
+  --green: #0b5c40;
+  --ink: #2b2116;
+  --gold1: #f6dd8a;
+  --gold2: #c9962f;
+  --gold3: #8a5f17;
+  --game-w: min(1120px, 92vw, calc((100vh - 230px) * 16 / 9));
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background-color: #fff8ea;
+  background-image:
+    radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(rgba(255, 250, 238, 0.22), rgba(255, 250, 238, 0.22)),
+    url("bg_doodles.jpg");
+  background-size: auto, auto, 900px 900px;
+  overflow-x: hidden;
+}
+
+/* --- ucan balonlar ------------------------------------------------------ */
+.sky { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.balloon {
+  position: absolute; width: 46px; height: 58px; border-radius: 50% 50% 48% 48%;
+  opacity: 0.85; animation: float 9s ease-in-out infinite;
+}
+.balloon::after {
+  content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 60px;
+  background: rgba(60, 40, 20, 0.35); transform: translateX(-50%);
+}
+.balloon::before {
+  content: ""; position: absolute; left: 12px; top: 10px; width: 10px; height: 16px;
+  border-radius: 50%; background: rgba(255, 255, 255, 0.55);
+}
+.b1 { left: 6%;  top: 18%; background: #e53935; }
+.b2 { right: 7%; top: 12%; background: #1e88e5; animation-delay: -3s; }
+.b3 { right: 12%; top: 55%; background: #fdd835; animation-delay: -6s; width: 38px; height: 48px; }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-22px) rotate(3deg); } }
+
+/* --- baslik ------------------------------------------------------------- */
+header { position: relative; z-index: 1; text-align: center; padding: 14px 16px 0; }
+.logo { width: min(520px, 80vw); height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 6px 0 rgba(0, 0, 0, 0.08)); animation: wobble 6s ease-in-out infinite; }
+.rainbow { width: min(420px, 60vw); height: auto; display: block; margin: -8px auto 0; opacity: 0.9; }
+.tagline { margin: 4px 0 0; font-size: 17px; font-weight: 600; color: #5a4320; }
+.tagline b { color: var(--green); font-weight: 800; }
+@keyframes wobble { 0%, 100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
+
+/* --- oyun cercevesi --------------------------------------------------- */
+main {
+  position: relative; z-index: 1;
+  display: flex; align-items: flex-end; justify-content: center; gap: 10px;
+  padding: 14px 12px 8px;
+}
+.frame-wrap { display: flex; flex-direction: column; align-items: center; }
+.frame {
+  position: relative;
+  padding: 18px;
+  border-radius: 6px;
+  background:
+    linear-gradient(135deg, var(--gold1) 0%, var(--gold2) 30%, #f9e7a6 50%, var(--gold2) 70%, var(--gold3) 100%);
+  box-shadow:
+    0 0 0 3px var(--gold3),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.45),
+    0 18px 34px rgba(60, 35, 10, 0.35),
+    0 4px 0 rgba(60, 35, 10, 0.25);
+}
+.frame::before {
+  content: ""; position: absolute; inset: 11px; border-radius: 3px;
+  box-shadow: inset 0 0 0 3px rgba(120, 80, 20, 0.6);
+  pointer-events: none;
+}
+#unity-container {
+  position: relative;
+  width: var(--game-w);
+  aspect-ratio: 16 / 9;
+  min-width: 560px;
+  background: #163f31;
+  border: 4px solid #2b1d0c;
+  overflow: hidden;
+}
+#unity-canvas { width: 100%; height: 100%; display: block; background: #163f31; outline: none; }
+
+.plaque {
+  margin-top: 12px;
+  padding: 6px 22px;
+  font-family: "Baloo", "Nunito", sans-serif; font-size: 17px; letter-spacing: 0.5px;
+  color: #3a2808;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f8e3a0 0%, #d8ac48 55%, #b98a2c 100%);
+  box-shadow: 0 0 0 2px #8a5f17, 0 4px 0 rgba(60, 35, 10, 0.25);
+}
+.plaque span { opacity: 0.6; padding: 0 4px; }
+
+/* --- yan karakterler -------------------------------------------------- */
+.side { height: auto; pointer-events: none; user-select: none; }
+.side.renk { width: 190px; margin-bottom: 60px; transform-origin: bottom center; animation: bob 3.2s ease-in-out infinite; }
+.side.bilge { width: 170px; margin-bottom: 70px; transform: scaleX(-1); animation: tilt 4s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+@keyframes tilt { 0%, 100% { transform: scaleX(-1) rotate(-4deg); } 50% { transform: scaleX(-1) rotate(4deg); } }
+@media (max-width: 1500px) { .side { display: none; } }
+
+/* --- kalem butonlar --------------------------------------------------- */
+.buttons { display: flex; gap: 18px; margin-top: 16px; flex-wrap: wrap; justify-content: center; }
+.pencil-btn {
+  position: relative;
+  font-family: "Baloo", "Nunito", sans-serif; font-size: 20px; color: #fff;
+  border: none; cursor: pointer;
+  padding: 10px 56px 10px 26px;
+  border-radius: 8px 0 0 8px;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+  box-shadow: inset 0 6px 0 rgba(255, 255, 255, 0.22), inset 0 -8px 0 rgba(0, 0, 0, 0.14);
+  clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 50%, calc(100% - 40px) 100%, 0 100%);
+  transition: transform 0.15s ease;
+}
+.pencil-btn::after {
+  content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 40px;
+  background: #f0cf9a;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.pencil-btn::before {
+  content: ""; position: absolute; right: 0; top: 50%; width: 15px; height: 15px;
+  transform: translateY(-50%); background: currentColor; z-index: 1;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  color: inherit;
+}
+.pencil-btn.red { background: #d7262b; }
+.pencil-btn.red::before { background: #a51b1f; }
+.pencil-btn.green { background: #1e8a4c; }
+.pencil-btn.green::before { background: #146236; }
+.pencil-btn:hover { transform: translateX(8px); }
+
+/* --- yukleme ------------------------------------------------------------ */
+#loading {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  background: radial-gradient(ellipse at 50% 40%, #1f5a45 0%, #0e3a2b 70%);
+  color: #fbeec9; transition: opacity 0.6s ease;
+}
+#loading.done { opacity: 0; }
+.load-renk { width: 22%; max-width: 190px; animation: bob 2.4s ease-in-out infinite; }
+.load-text { font-family: "Baloo", "Nunito", sans-serif; font-size: 22px; }
+.load-bar { width: 46%; height: 16px; border-radius: 8px; background: rgba(0, 0, 0, 0.35); position: relative; }
+#load-fill { position: relative; height: 100%; width: 0%; border-radius: 8px; background: linear-gradient(90deg, #e53935, #fb8c00, #fdd835, #43a047, #1e88e5, #8e24aa); transition: width 0.2s; }
+.load-pencil {
+  position: absolute; right: -24px; top: 50%; width: 30px; height: 14px; transform: translateY(-50%);
+  background: #f0cf9a; clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.load-tip { font-size: 14px; opacity: 0.75; }
+
+#unity-warning { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); background: #fff3cd; color: #5a4320; padding: 8px 14px; border-radius: 8px; display: none; font-size: 14px; z-index: 5; }
+#unity-warning .error { color: #b3261e; }
+
+/* --- nasil oynanir kartlari ------------------------------------------- */
+.cards {
+  position: relative; z-index: 1;
+  display: flex; gap: 22px; justify-content: center; flex-wrap: wrap;
+  padding: 26px 16px 10px;
+}
+.card {
+  position: relative; width: 280px; padding: 26px 20px 18px;
+  background: #fffdf6; border-radius: 18px;
+  border: 3px dashed rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 0 rgba(90, 60, 20, 0.12);
+}
+.card.c1 { transform: rotate(-1.5deg); }
+.card.c2 { transform: rotate(1deg); }
+.card.c3 { transform: rotate(-0.5deg); }
+.card .num {
+  position: absolute; top: -18px; left: 18px; width: 40px; height: 40px; border-radius: 50%;
+  font-family: "Baloo", sans-serif; font-size: 22px; color: #fff; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.18);
+}
+.c1 .num { background: #e53935; } .c2 .num { background: #1e88e5; } .c3 .num { background: #43a047; }
+.card h3 { margin: 4px 0 6px; font-family: "Baloo", sans-serif; font-size: 24px; color: var(--green); }
+.card p { margin: 0; font-size: 15px; line-height: 1.45; }
+
+/* --- alt kisim ----------------------------------------------------------- */
+footer { position: relative; z-index: 1; text-align: center; padding-top: 18px; }
+footer p { margin: 2px auto; font-weight: 800; color: #5a4320; display: table; padding: 2px 14px; border-radius: 12px; background: rgba(255, 250, 238, 0.85); }
+footer p.small { font-weight: 600; font-size: 12px; opacity: 0.75; }
+.fence {
+  margin-top: 14px; height: 150px;
+  background: url("pencil_fence.png") repeat-x bottom left;
+  background-size: auto 150px;
+}
+
+@media (max-width: 700px) {
+  #unity-container { min-width: 0; width: 94vw; }
+  .frame { padding: 10px; }
+  .tagline { font-size: 14px; }
+}

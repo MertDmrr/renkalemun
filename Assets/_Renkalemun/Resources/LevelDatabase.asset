@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 258168f0ebd3745ebae9278c5319240d, type: 3}
+  m_Name: LevelDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.LevelDatabase
+  levels:
+  - {fileID: 11400000, guid: ddef2ecc9928847ffa6c5e00a959c5e3, type: 2}
+  - {fileID: 11400000, guid: 4cd97b8b6722548aa828498fa5e76d9b, type: 2}
+  - {fileID: 11400000, guid: 266e4bfb5b6c7464cb7b1edeab96fc5b, type: 2}
+  - {fileID: 11400000, guid: 35df471d7710c47adaa0fc3843df5e32, type: 2}
+  - {fileID: 11400000, guid: 3a11bb38a55094455abfdbaf9e269b5e, type: 2}
+  - {fileID: 11400000, guid: 9914f7516c7c449a2b958947e61ab007, type: 2}
+  - {fileID: 11400000, guid: 573b922c186cf4049b8a1f6e31f6c5f8, type: 2}
+  - {fileID: 11400000, guid: 9a1b910b3b32144ec8a6600d66eaf367, type: 2}
+  - {fileID: 11400000, guid: 4a885fb36dce4490a9882ccc291d816f, type: 2}
+  - {fileID: 11400000, guid: b6ad1f502511a45a3bbc39acce80d3ac, type: 2}

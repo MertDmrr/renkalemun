@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4def867188ec4752a694c5249cfaec9, type: 3}
+  m_Name: Bolum08_GrandeJatte
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.LevelData
+  levelName: "La Grande Jatte Adas\u0131nda Bir Pazar \xD6\u011Fleden Sonras\u0131"
+  description: 
+  painting: {fileID: 2800000, guid: efdd756d816f740f686a4bf722cbfecf, type: 3}
+  isFamousPainting: 1
+  artist: Georges Seurat
+  paintingTitle: "La Grande Jatte Adas\u0131nda Bir Pazar \xD6\u011Fleden Sonras\u0131"
+  year: 1884-1886
+  funFact: "Seurat bu dev tabloyu say\u0131s\u0131z minik renkli noktayla yapt\u0131.
+    Bu tekni\u011Fe noktac\u0131l\u0131k denir."
+  timeLimit: 90
+  passThreshold: 0.66
+  difficulty: 5
+  characterScale: 0.9
+  sceneName: Bolum08_GrandeJatte

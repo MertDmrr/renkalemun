@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4def867188ec4752a694c5249cfaec9, type: 3}
+  m_Name: Bolum07_Aycicekleri
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.LevelData
+  levelName: "Ay\xE7i\xE7ekleri"
+  description: 
+  painting: {fileID: 2800000, guid: 398f9aa0331614a469068c00c4ed15e5, type: 3}
+  isFamousPainting: 1
+  artist: Vincent van Gogh
+  paintingTitle: "Ay\xE7i\xE7ekleri"
+  year: 1888
+  funFact: "Van Gogh ay\xE7i\xE7eklerini arkada\u015F\u0131n\u0131n odas\u0131n\u0131
+    s\xFCslemek i\xE7in resmetti. Sar\u0131n\u0131n onlarca tonunu bul!"
+  timeLimit: 95
+  passThreshold: 0.68
+  difficulty: 4
+  characterScale: 0.9
+  sceneName: Bolum07_Aycicekleri

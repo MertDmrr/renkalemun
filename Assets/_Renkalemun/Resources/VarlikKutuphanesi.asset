@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba860eeceec5a4f83936392aa3f81aaa, type: 3}
+  m_Name: VarlikKutuphanesi
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.AssetLibrary
+  logo: {fileID: 21300000, guid: 13fe14547cc3342bf9678c1c1f5697a7, type: 3}
+  logoWhite: {fileID: 21300000, guid: 377d43f81f6e34b599d1d68eb4120354, type: 3}
+  menuBackground: {fileID: 21300000, guid: 358671dfc8d87447c9188c36cc1cd860, type: 3}
+  galleryWall: {fileID: 21300000, guid: 82fedefd11b9f455990ddcae922a87e4, type: 3}
+  figureColorful: {fileID: 21300000, guid: db89412d244b3426ea28a4584777c431, type: 3}
+  figureWhite: {fileID: 21300000, guid: 7d93e096264604cdc94ab4b74dd32e13, type: 3}
+  characterPreview: {fileID: 21300000, guid: cf94db0c5909f4075b1d22c7e57e160d, type: 3}
+  poseThumbnails:
+  - {fileID: 21300000, guid: db7406a5af1774d518eab2621ffe27f9, type: 3}
+  - {fileID: 21300000, guid: 45d3ee706998d4a219de7fd5bd2c8515, type: 3}
+  - {fileID: 21300000, guid: b63b883282f764f7094ad3d7a1bfde0d, type: 3}
+  - {fileID: 21300000, guid: 3d1ef2a3dee384e9da64be9e785078cf, type: 3}
+  - {fileID: 21300000, guid: d1e9503ad25824e679c27470b83e66c7, type: 3}
+  - {fileID: 21300000, guid: ee01600c837f4491b9b26785d826d22f, type: 3}
+  gameLogo: {fileID: 21300000, guid: 11b21b76271be40368b0e06d6096cad4, type: 3}
+  museumBackground: {fileID: 21300000, guid: 9c71cbd2c10ae4fe89f32c2e5380ee1c, type: 3}
+  renkMenu: {fileID: 21300000, guid: 77613829205944fd7a3127cba453190b, type: 3}
+  bilgeFull: {fileID: 21300000, guid: 957f9525d2bd14d4f8f98779ad82bfdb, type: 3}
+  pencilButtonBody: {fileID: 21300000, guid: 028179646cbe746f8a8c73b0db93e573, type: 3}
+  pencilButtonOverlay: {fileID: 21300000, guid: 7cd678eb55ff847bdaa3bf91e297db8a, type: 3}
+  panel: {fileID: 21300000, guid: 26261feef7dfb4d5eaa1be07f1d10429, type: 3}
+  plaque: {fileID: 21300000, guid: 6bfc3c153d04a43eaa6d9b25701d3358, type: 3}
+  closeButton: {fileID: 21300000, guid: 25bb010a1cbb642548ba0ca7d2d68f60, type: 3}
+  frameSmall: {fileID: 21300000, guid: f5f8509c46b4b4b4b8dcec4b30cc4b05, type: 3}
+  label: {fileID: 21300000, guid: f186ee0664f31421ea6e74174db98f1a, type: 3}
+  drape: {fileID: 21300000, guid: 67477f3946ccd4bd6bd1fc4e60ac1b3e, type: 3}
+  lockIcon: {fileID: 21300000, guid: 8a920cc16c07f4106bb309f43c8cf217, type: 3}
+  ticket: {fileID: 21300000, guid: 79556a6092f6d46a392b445e180b4546, type: 3}
+  visitorCard: {fileID: 21300000, guid: 14efe8874f0a1425b9a940066be06ed3, type: 3}
+  rays: {fileID: 21300000, guid: 9e3684090330b4f828b098274793ede2, type: 3}
+  rounded: {fileID: 21300000, guid: d1545471be3f848c3a66f2cfe97d52cd, type: 3}
+  circle: {fileID: 21300000, guid: e91553d9032e84ac180fce396d1a7830, type: 3}
+  star: {fileID: 21300000, guid: 728be472259f74acf8adf7c626460d90, type: 3}
+  ring: {fileID: 21300000, guid: 96842e939532d4c10bd23df19faa1c7d, type: 3}
+  dot: {fileID: 21300000, guid: 7e4a78da2dc154de9b4b03aecadfed1c, type: 3}
+  frame: {fileID: 21300000, guid: 657693545e2e84bc7991f9b609f77f61, type: 3}
+  lens: {fileID: 21300000, guid: 44e4a851639104986aaf50a64c3c84af, type: 3}
+  icons:
+  - name: brush
+    sprite: {fileID: 21300000, guid: b7df3db84447749ba8a164485a938d7e, type: 3}
+  - name: dropper
+    sprite: {fileID: 21300000, guid: ec6627adf6a6847d4af87272a2feb9f1, type: 3}
+  - name: eraser
+    sprite: {fileID: 21300000, guid: 32bd819579f47488c84af7659e6f8c33, type: 3}
+  - name: eye
+    sprite: {fileID: 21300000, guid: b42cb59aaab68498bacebceb2a57eda5, type: 3}
+  - name: eyeoff
+    sprite: {fileID: 21300000, guid: 33fe6911614a3467ea15512c899729b5, type: 3}
+  - name: fit
+    sprite: {fileID: 21300000, guid: 7403fc23008a742dfb3bc1f78bd40b87, type: 3}
+  - name: flip
+    sprite: {fileID: 21300000, guid: 927735f95d68848558932ca97ad113a3, type: 3}
+  - name: marker
+    sprite: {fileID: 21300000, guid: 3721b2231bdd34b2f973811c24d5c8c0, type: 3}
+  - name: pastel
+    sprite: {fileID: 21300000, guid: 38395553656204c69a6d99c4764f585e, type: 3}
+  - name: pencil
+    sprite: {fileID: 21300000, guid: e2cc26c37f5904a46881ff96077fc279, type: 3}
+  - name: redo
+    sprite: {fileID: 21300000, guid: c4b1638d7cc764baa95ac30c67c8ae79, type: 3}
+  - name: rotl
+    sprite: {fileID: 21300000, guid: 5c0fb74e403cd48efa515cb9aae7edee, type: 3}
+  - name: rotr
+    sprite: {fileID: 21300000, guid: 6e5957fe3d503491893f02223da5b7f1, type: 3}
+  - name: undo
+    sprite: {fileID: 21300000, guid: 2f684c76679dc476db1303b466a41b65, type: 3}
+  - name: zoomin
+    sprite: {fileID: 21300000, guid: 4db866a90dbca4ae9927c43fc027be30, type: 3}
+  - name: zoomout
+    sprite: {fileID: 21300000, guid: 7a821ad914ef94213bf3b225f967d61d, type: 3}
+  bodyFont: {fileID: 11400000, guid: 6568ac51fd5114a9ba158eea3f477182, type: 2}
+  heavyFont: {fileID: 11400000, guid: c5277932d0f7c4ede8a68bafa6032cc1, type: 2}
+  titleFont: {fileID: 11400000, guid: 6f7430669efea47198c7e48bc9203aa2, type: 2}
+  displayFont: {fileID: 11400000, guid: 153913be8b99042dab7121a35c9cb6ea, type: 2}
+  music:
+  - name: game
+    clip: {fileID: 8300000, guid: 2a96d72ea66cb4935bfa36dc1458565e, type: 3}
+    volume: 1
+  - name: menu
+    clip: {fileID: 8300000, guid: c4c7c0741b2124a2881551a46561ce01, type: 3}
+    volume: 1
+  - name: story
+    clip: {fileID: 8300000, guid: 0ed38f53effe648c4b5a77cca8ad5f13, type: 3}
+    volume: 1
+  sfx:
+  - name: badge
+    clip: {fileID: 8300000, guid: 32fdac42602d44907ac91304e4d480ef, type: 3}
+    volume: 1
+  - name: brush
+    clip: {fileID: 8300000, guid: 63a57d532a69943069579a4840ba247f, type: 3}
+    volume: 1
+  - name: click
+    clip: {fileID: 8300000, guid: 1343e75fcb70c4f26a9b162286f0880f, type: 3}
+    volume: 1
+  - name: fail
+    clip: {fileID: 8300000, guid: 20c98f24e9e6445a6a880bcb676f8d43, type: 3}
+    volume: 1
+  - name: pick
+    clip: {fileID: 8300000, guid: f5ba29bb907454767a5f92e33f6f3d3d, type: 3}
+    volume: 1
+  - name: search
+    clip: {fileID: 8300000, guid: e1415bda358bb425f9d6d0965a987bc8, type: 3}
+    volume: 1
+  - name: sparkle
+    clip: {fileID: 8300000, guid: 41148034ef6274a30888261ed068d2c0, type: 3}
+    volume: 1
+  - name: star
+    clip: {fileID: 8300000, guid: 262313b77d647421e8d2677dff02f7e9, type: 3}
+    volume: 1
+  - name: success
+    clip: {fileID: 8300000, guid: 2b3d29a2d39f040e8825713ad11b0eab, type: 3}
+    volume: 1
+  - name: tick
+    clip: {fileID: 8300000, guid: dc18134a9e8c2491f8afcd90215bbcd1, type: 3}
+    volume: 1
+  - name: whoosh
+    clip: {fileID: 8300000, guid: 31d58a005d80c4d508e5aaab31df63d4, type: 3}
+    volume: 1
+  loadingScreenPrefab: {fileID: 8869802650609309974, guid: 2266a0f7c35ca41309cbd39d36ceeaa8, type: 3}
+  storyPlayerPrefab: {fileID: 4679830112903587586, guid: 55e4f65a341184ca1af982efdfd38bb5, type: 3}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4def867188ec4752a694c5249cfaec9, type: 3}
+  m_Name: Bolum03_Monet
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.LevelData
+  levelName: "\u0130zlenim, G\xFCn Do\u011Fumu"
+  description: 
+  painting: {fileID: 2800000, guid: 64c576fe7470d480eb08c6d0e908c4ab, type: 3}
+  isFamousPainting: 1
+  artist: Claude Monet
+  paintingTitle: "\u0130zlenim, G\xFCn Do\u011Fumu"
+  year: 1872
+  funFact: "Bu tablo 'Empresyonizm' ak\u0131m\u0131na ad\u0131n\u0131 verdi. Sisli
+    limanda g\xFCne\u015F turuncu bir top gibi parl\u0131yor."
+  timeLimit: 105
+  passThreshold: 0.7
+  difficulty: 2
+  characterScale: 0.9
+  sceneName: Bolum03_Monet
