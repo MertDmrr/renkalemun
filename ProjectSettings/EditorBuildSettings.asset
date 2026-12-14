@@ -6,40 +6,40 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/MainMenu.unity
+    path: Assets/Scenes/MainMenu.unity
     guid: 4c290b115dcf54ff7a8966eae542e7da
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum01_RenkliKoy.unity
+    path: Assets/Scenes/Bolumler/Bolum01_RenkliKoy.unity
     guid: 521c3c8220288467b885130b3c268f0f
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum02_Mondrian.unity
+    path: Assets/Scenes/Bolumler/Bolum02_Mondrian.unity
     guid: e998a2fce65154d2ab3c798433813382
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum03_Monet.unity
+    path: Assets/Scenes/Bolumler/Bolum03_Monet.unity
     guid: e92931f91eb8147179fcabe7b94c3840
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum04_YatakOdasi.unity
+    path: Assets/Scenes/Bolumler/Bolum04_YatakOdasi.unity
     guid: ee8a297ed03b74959b1413f9e46ac453
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum05_BuyukDalga.unity
+    path: Assets/Scenes/Bolumler/Bolum05_BuyukDalga.unity
     guid: 5b75781b00a9049d0b324e8d4c69690e
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum06_KaplumbagaTerbiyecisi.unity
+    path: Assets/Scenes/Bolumler/Bolum06_KaplumbagaTerbiyecisi.unity
     guid: 017869c3cd5cc49f5b67883c1e528b72
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum07_Aycicekleri.unity
+    path: Assets/Scenes/Bolumler/Bolum07_Aycicekleri.unity
     guid: 6faf11d92d70d436c910badd9964eb0d
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum08_GrandeJatte.unity
+    path: Assets/Scenes/Bolumler/Bolum08_GrandeJatte.unity
     guid: 1c0c7a03160314039b9c99e6186b7997
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum09_Opucuk.unity
+    path: Assets/Scenes/Bolumler/Bolum09_Opucuk.unity
     guid: d019a8a5568a04e09955f2c203ba4e91
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Bolumler/Bolum10_Kandinsky.unity
+    path: Assets/Scenes/Bolumler/Bolum10_Kandinsky.unity
     guid: 39b78000deb0b4f32a569cf4ac7b7d3d
   - enabled: 1
-    path: Assets/_Renkalemun/Scenes/Game.unity
+    path: Assets/Scenes/Game.unity
     guid: 65e82f57bba0d4ed48e2b6903b749e76
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}

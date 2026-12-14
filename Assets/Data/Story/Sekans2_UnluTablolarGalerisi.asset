@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2e58d6da41a642abb8df4cc5f855380, type: 3}
+  m_Name: Sekans2_UnluTablolarGalerisi
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.StorySequence
+  title: "Sekans 2: \xDCnl\xFC Tablolar Galerisi"
+  pages:
+  - image: {fileID: 21300000, guid: 1dfaad5eb8336425aba63ff28609041b, type: 3}
+    speaker: 2
+    text: "\u0130lk turu sen kazand\u0131n! Do\u011Frusu seni hi\xE7 g\xF6remedim.
+      Ama as\u0131l oyun \u015Fimdi ba\u015Fl\u0131yor."
+  - image: {fileID: 21300000, guid: 1dfaad5eb8336425aba63ff28609041b, type: 3}
+    speaker: 0
+    text: "Bilge fenerini kald\u0131rd\u0131 ve Renk'i \xDCnl\xFC Tablolar Galerisi'ne
+      g\xF6t\xFCrd\xFC. Duvarlarda Mondrian'\u0131n \xE7izgileri, Monet'nin g\xFCn
+      do\u011Fumu, Hokusai'nin dalgas\u0131 ve Van Gogh'un ay\xE7i\xE7ekleri vard\u0131."
+  - image: {fileID: 21300000, guid: 1dfaad5eb8336425aba63ff28609041b, type: 3}
+    speaker: 2
+    text: "Bu tablolar\u0131 d\xFCnyan\u0131n en \xFCnl\xFC ressamlar\u0131 yapt\u0131.
+      Her tablo bir \xF6ncekinden daha kar\u0131\u015F\u0131k, s\xFCre ise daha k\u0131sa.
+      Bakal\u0131m bunlarda da saklanabilecek misin?"
+  - image: {fileID: 21300000, guid: 3775871d2fd69499ba1e13892abc57a8, type: 3}
+    speaker: 3
+    text: "Unutma, usta ressamlar renklerini \xF6nce dikkatle se\xE7er. Damlal\u0131kla
+      tablodan rengi al, sonra benim kalemlerimden en uygununu kullan. Kenarlar\u0131n\u0131
+      boyamay\u0131 da unutma!"
+  - image: {fileID: 21300000, guid: d2fe87be24a5147f7afefa5283262ab9, type: 3}
+    speaker: 1
+    text: "B\xFCy\xFCte\xE7le yakla\u015F\u0131p en k\xFC\xE7\xFCk ayr\u0131nt\u0131y\u0131
+      bile boyayaca\u011F\u0131m. Kalemlerim haz\u0131r, ben de haz\u0131r\u0131m!"

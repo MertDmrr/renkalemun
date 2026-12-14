@@ -23,7 +23,7 @@ body {
   background-image:
     radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 60%),
     linear-gradient(rgba(255, 250, 238, 0.22), rgba(255, 250, 238, 0.22)),
-    url("bg_doodles.jpg");
+    url("bg_doodles.png");
   background-size: auto, auto, 900px 900px;
   overflow-x: hidden;
 }

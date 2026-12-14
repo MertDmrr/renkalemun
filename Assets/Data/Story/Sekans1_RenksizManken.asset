@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2e58d6da41a642abb8df4cc5f855380, type: 3}
+  m_Name: Sekans1_RenksizManken
+  m_EditorClassIdentifier: Assembly-CSharp::Renkalemun.StorySequence
+  title: 'Sekans 1: Renksiz Manken'
+  pages:
+  - image: {fileID: 21300000, guid: 42862f1a4d0c54425958c76894e09114, type: 3}
+    speaker: 0
+    text: "Gece yar\u0131s\u0131 olmu\u015Ftu. M\xFCzenin son ziyaret\xE7isi de gitmi\u015F,
+      \u0131\u015F\u0131klar tek tek s\xF6nm\xFC\u015Ft\xFC. Salonlarda yaln\u0131zca
+      tablolar ve ay \u0131\u015F\u0131\u011F\u0131 kalm\u0131\u015Ft\u0131."
+  - image: {fileID: 21300000, guid: fa0a3f32c07ee48e89aeab78400be952, type: 3}
+    speaker: 0
+    text: "M\xFCzenin resim at\xF6lyesinde, ressamlar\u0131n \xE7izim yaparken kulland\u0131\u011F\u0131
+      ah\u015Fap bir manken duruyordu. Bembeyazd\u0131. O gece mankenin g\xF6zleri
+      yava\u015F\xE7a a\xE7\u0131ld\u0131."
+  - image: {fileID: 21300000, guid: fa0a3f32c07ee48e89aeab78400be952, type: 3}
+    speaker: 1
+    text: "Neredeyim ben? Duvardaki tablolar rengarenk ama ben bembeyaz\u0131m! Bana
+      Renk diyebilirsiniz. Belki bir g\xFCn bu isme lay\u0131k olurum."
+  - image: {fileID: 21300000, guid: 89783f0c477c74704afd6dc047f58de2, type: 3}
+    speaker: 2
+    text: "Hu hu! Ben m\xFCzenin gece bek\xE7isi Bayku\u015F Bilge'yim. Her gece
+      fenerimi yakar, tablolarla saklamba\xE7 oynar\u0131m. Ebe hep benim, b\xFCy\xFCtecimden
+      hi\xE7bir \u015Fey ka\xE7maz!"
+  - image: {fileID: 21300000, guid: 89783f0c477c74704afd6dc047f58de2, type: 3}
+    speaker: 1
+    text: Ben de oynamak istiyorum! Ama bu kadar beyazken nereye saklansam beni hemen
+      bulursun.
+  - image: {fileID: 21300000, guid: 3775871d2fd69499ba1e13892abc57a8, type: 3}
+    speaker: 3
+    text: "Psst! Rafa bak, buraday\u0131m! Ben bir Faber-Castell kutusuyum. Ailemiz
+      1761'den beri ressamlara renk ta\u015F\u0131yor. \u0130\xE7imde kuru boyalar,
+      pastel boyalar, ke\xE7eli kalemler ve sulu boyalar var."
+  - image: {fileID: 21300000, guid: 3775871d2fd69499ba1e13892abc57a8, type: 3}
+    speaker: 3
+    text: "Kuru boya ince ayr\u0131nt\u0131lar i\xE7indir, pastel boya yumu\u015Fak
+      ge\xE7i\u015Fler. Ke\xE7eli kalem canl\u0131 ve net boyar, sulu boya ise kat
+      kat koyula\u015F\u0131r. Hangisini ne zaman kullanaca\u011F\u0131n\u0131 bilen
+      en iyi saklan\u0131r!"
+  - image: {fileID: 21300000, guid: d2fe87be24a5147f7afefa5283262ab9, type: 3}
+    speaker: 1
+    text: "Buldum! Kendimi tablonun renkleriyle boyarsam onun bir par\xE7as\u0131
+      olurum. O zaman Bayku\u015F Bilge beni asla g\xF6remez!"
+  - image: {fileID: 21300000, guid: d2fe87be24a5147f7afefa5283262ab9, type: 3}
+    speaker: 2
+    text: "Cesur bir fikir! Kural basit: Tabloda bir yere saklan, poz se\xE7 ve kendini
+      boya. S\xFCre bitince b\xFCy\xFCtecimle arayaca\u011F\u0131m. Tabloya yeterince
+      benzersen kazan\u0131rs\u0131n, benzemezsen seni yakalar\u0131m!"

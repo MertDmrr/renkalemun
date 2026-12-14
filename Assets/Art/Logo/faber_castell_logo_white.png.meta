@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 377d43f81f6e34b599d1d68eb4120354
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3539766701062460635
+    second: faber_castell_logo_white_0
+  - first:
+      213: -8060639575225434651
+    second: faber_castell_logo_white_1
+  - first:
+      213: -467740997034042873
+    second: faber_castell_logo_white_2
+  - first:
+      213: 5077634896039814368
+    second: faber_castell_logo_white_3
+  - first:
+      213: 9021530983616386260
+    second: faber_castell_logo_white_4
+  - first:
+      213: 4033006537741275686
+    second: faber_castell_logo_white_5
+  - first:
+      213: -4837404186267045436
+    second: faber_castell_logo_white_6
+  - first:
+      213: 1822019497555746741
+    second: faber_castell_logo_white_7
+  - first:
+      213: -5496338663984246757
+    second: faber_castell_logo_white_8
+  - first:
+      213: 5174954271845500186
+    second: faber_castell_logo_white_9
+  - first:
+      213: 8662248716693953766
+    second: faber_castell_logo_white_10
+  - first:
+      213: -6743080091454598998
+    second: faber_castell_logo_white_11
+  - first:
+      213: 7446344936960255380
+    second: faber_castell_logo_white_12
+  - first:
+      213: 2487544147689361497
+    second: faber_castell_logo_white_13
+  - first:
+      213: -5400914662226508525
+    second: faber_castell_logo_white_14
+  - first:
+      213: -7917572873195023899
+    second: faber_castell_logo_white_15
+  - first:
+      213: 6737288087699960745
+    second: faber_castell_logo_white_16
+  - first:
+      213: 4002748048761011174
+    second: faber_castell_logo_white_17
+  - first:
+      213: 1673580074785454577
+    second: faber_castell_logo_white_18
+  - first:
+      213: -7048390390514154057
+    second: faber_castell_logo_white_19
+  - first:
+      213: -2672143202220059941
+    second: faber_castell_logo_white_20
+  - first:
+      213: -5231797851423548911
+    second: faber_castell_logo_white_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: faber_castell_logo_white_0
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 143
+        width: 137
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b6a6b90f830eec0800000000000000
+      internalID: -3539766701062460635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 54
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed7b30730bd22090800000000000000
+      internalID: -8060639575225434651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 41
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a16e89a004289f0800000000000000
+      internalID: -467740997034042873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_3
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 40
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4a4951902677640800000000000000
+      internalID: 5077634896039814368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 41
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d492a8a1aae23d70800000000000000
+      internalID: 9021530983616386260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_5
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 41
+        width: 82
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62295ea041e18f730800000000000000
+      internalID: 4033006537741275686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_6
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 40
+        width: 74
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1b092b5861edcb0800000000000000
+      internalID: -4837404186267045436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_7
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 41
+        width: 73
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf55ad541d194910800000000000000
+      internalID: 1822019497555746741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_8
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 40
+        width: 43
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1059ff1b1519b3b0800000000000000
+      internalID: -5496338663984246757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_9
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 41
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15cd3efd7121d740800000000000000
+      internalID: 5174954271845500186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 41
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec50a2305d763870800000000000000
+      internalID: 8662248716693953766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_11
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 41
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa017d81264cb62a0800000000000000
+      internalID: -6743080091454598998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_12
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 41
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4956b8a844bb65760800000000000000
+      internalID: 7446344936960255380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_13
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95050260938858220800000000000000
+      internalID: 2487544147689361497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3154acfdab81c05b0800000000000000
+      internalID: -5400914662226508525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_15
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 0
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e111f1cb612f1290800000000000000
+      internalID: -7917572873195023899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_16
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3b3d0f1d7af7d50800000000000000
+      internalID: 6737288087699960745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_17
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 0
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebb9c3942e9c8730800000000000000
+      internalID: 4002748048761011174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_18
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f932c40630c93710800000000000000
+      internalID: 1673580074785454577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_19
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 0
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b58027a8461f2e90800000000000000
+      internalID: -7048390390514154057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_20
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2d2ba4ae3aaead0800000000000000
+      internalID: -2672143202220059941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faber_castell_logo_white_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a5f39c29be467b0800000000000000
+      internalID: -5231797851423548911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      faber_castell_logo_white_0: -3539766701062460635
+      faber_castell_logo_white_1: -8060639575225434651
+      faber_castell_logo_white_10: 8662248716693953766
+      faber_castell_logo_white_11: -6743080091454598998
+      faber_castell_logo_white_12: 7446344936960255380
+      faber_castell_logo_white_13: 2487544147689361497
+      faber_castell_logo_white_14: -5400914662226508525
+      faber_castell_logo_white_15: -7917572873195023899
+      faber_castell_logo_white_16: 6737288087699960745
+      faber_castell_logo_white_17: 4002748048761011174
+      faber_castell_logo_white_18: 1673580074785454577
+      faber_castell_logo_white_19: -7048390390514154057
+      faber_castell_logo_white_2: -467740997034042873
+      faber_castell_logo_white_20: -2672143202220059941
+      faber_castell_logo_white_21: -5231797851423548911
+      faber_castell_logo_white_3: 5077634896039814368
+      faber_castell_logo_white_4: 9021530983616386260
+      faber_castell_logo_white_5: 4033006537741275686
+      faber_castell_logo_white_6: -4837404186267045436
+      faber_castell_logo_white_7: 1822019497555746741
+      faber_castell_logo_white_8: -5496338663984246757
+      faber_castell_logo_white_9: 5174954271845500186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
