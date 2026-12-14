@@ -30,7 +30,7 @@
             <img class="load-renk" src="TemplateData/renk_menu.png" alt="">
             <div class="load-text">Galeri hazırlanıyor... <span id="load-pct">%0</span></div>
             <div class="load-bar"><div id="load-fill"><span class="load-pencil"></span></div></div>
-            <div class="load-tip">İpucu: Boşluk tuşu damlalıktır, tablodan renk alır.</div>
+            <div class="load-tip">Boşluk tuşu damlalıktır, tablodan renk alır.</div>
           </div>
           <div id="unity-warning"></div>
         </div>
@@ -57,8 +57,8 @@
     </div>
     <div class="card c3">
       <div class="num">3</div>
-      <h3>Gizlen</h3>
-      <p>Hazırım'a bas. Baykuş Bilge büyüteciyle arar; hedefi geçersen saklandın, rozetleri topla!</p>
+      <h3>Bilge Arar</h3>
+      <p>Hazırım'a bas. Baykuş Bilge feneriyle arar; hedefi geçersen saklandın, rozetleri topla!</p>
     </div>
   </section>
 
@@ -95,12 +95,12 @@
     }
 
     var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/WebGL.loader.js";
+    var loaderUrl = buildUrl + "/Web.loader.js";
     var config = {
       arguments: [],
-      dataUrl: buildUrl + "/WebGL.data.unityweb",
-      frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
-      codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+      dataUrl: buildUrl + "/Web.data.unityweb",
+      frameworkUrl: buildUrl + "/Web.framework.js.unityweb",
+      codeUrl: buildUrl + "/Web.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "Mert Demir",
       productName: "Renkalemun",
