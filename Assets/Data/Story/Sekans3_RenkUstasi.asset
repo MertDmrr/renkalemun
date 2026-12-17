@@ -16,27 +16,39 @@ MonoBehaviour:
   pages:
   - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
     speaker: 0
-    text: "Gece boyunca Renk galerideki b\xFCt\xFCn tablolarda sakland\u0131. Bayku\u015F
-      Bilge fenerini her k\xF6\u015Feye tuttu, b\xFCy\xFCteciyle tek tek bakt\u0131
-      ama onu bir kez bile bulamad\u0131."
+    text: "Son tabloda da Bilge'nin b\xFCy\xFCteci Renk'in \xFCzerinden ge\xE7ip
+      gitti. Renk b\xFCt\xFCn gece on tabloda saklanm\u0131\u015F, bir kez bile yakalanmam\u0131\u015Ft\u0131."
   - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
     speaker: 2
-    text: "Hu hu! Y\u0131llard\u0131r ebeyim, ilk kez yenildim! Bu alt\u0131n f\u0131r\xE7a
-      madalyas\u0131 art\u0131k senin. Sen ger\xE7ek bir Renk Ustas\u0131s\u0131n."
+    text: "Hu hu! Y\u0131llard\u0131r bu m\xFCzenin ebesiyim, ilk kez yenildim. Bu
+      alt\u0131n f\u0131r\xE7a madalyas\u0131 art\u0131k senin. Sen ger\xE7ek bir
+      Renk Ustas\u0131s\u0131n!"
   - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
-    speaker: 3
-    text: "Aferin sana! Kalemlerimi hi\xE7 bu kadar g\xFCzel kullanan olmam\u0131\u015Ft\u0131."
-  - image: {fileID: 21300000, guid: 2f34215e3bf444e2dbb9f658cc66eb6a, type: 3}
-    speaker: 0
-    text: "Pencereden ilk g\xFCne\u015F \u0131\u015F\u0131klar\u0131 s\xFCz\xFCld\xFC.
-      Renk kendine bakt\u0131: \xDCzerindeki her renk, sakland\u0131\u011F\u0131
-      bir tablodan kalm\u0131\u015Ft\u0131."
-  - image: {fileID: 21300000, guid: 6a4a1855b64f047ab867e6130a7cbad8, type: 3}
     speaker: 1
-    text: "Bembeyaz ba\u015Flad\u0131m ama \u015Fimdi her tablodan bir rengim var.
-      Yar\u0131n gece yine oynayal\u0131m m\u0131, Bilge?"
+    text: "Te\u015Fekk\xFCrler Bilge! Ama sabah olmak \xFCzere. M\xFCze a\xE7\u0131l\u0131nca
+      ne olaca\u011F\u0131m? Yine at\xF6lyede unutulmu\u015F beyaz bir manken mi?"
+  - image: {fileID: 21300000, guid: 3775871d2fd69499ba1e13892abc57a8, type: 3}
+    speaker: 3
+    text: "Art\u0131k beyaz de\u011Filsin ki! Sakland\u0131\u011F\u0131n her tablodan
+      \xFCzerinde bir renk kald\u0131. O renkler art\u0131k senin. Onlarla ne yapaca\u011F\u0131na
+      sen karar ver."
   - image: {fileID: 21300000, guid: 6a4a1855b64f047ab867e6130a7cbad8, type: 3}
     speaker: 0
-    text: "O sabah m\xFCzeye gelen \xE7ocuklar at\xF6lyede yeni bir resim buldu.
-      K\xF6\u015Fesinde k\xFC\xE7\xFCk bir imza vard\u0131: Renk. \u015Eimdi s\u0131ra
-      sende: Kalemlerini al ve kendi resmini yap!"
+    text: "Renk at\xF6lyeye ko\u015Ftu ve bo\u015F bir tuval ald\u0131. Bu kez saklanmak
+      i\xE7in de\u011Fil, kendini anlatmak i\xE7in boyad\u0131: ay \u0131\u015F\u0131\u011F\u0131n\u0131,
+      Bilge'nin fenerini ve on tablonun renklerini."
+  - image: {fileID: 21300000, guid: 6a4a1855b64f047ab867e6130a7cbad8, type: 3}
+    speaker: 2
+    text: "G\xFCn do\u011Fuyor! Bu tablo ana salondaki bo\u015F duvara \xE7ok yak\u0131\u015F\u0131r.
+      Sen de yan\u0131nda dur; art\u0131k bu m\xFCzenin bir par\xE7as\u0131s\u0131n."
+  - image: {fileID: 21300000, guid: 263b7f73ddd4248fba46cde8d5372efb, type: 3}
+    speaker: 0
+    text: "Sabah kap\u0131lar a\xE7\u0131ld\u0131\u011F\u0131nda ziyaret\xE7iler
+      ana salonda iki yenilik g\xF6rd\xFC: duvarda Renk Ustas\u0131 adl\u0131 bir
+      tablo, kaidenin \xFCst\xFCnde de rengarenk bir manken. Alt\u0131ndaki plakada
+      tek kelime yaz\u0131yordu: RENK."
+  - image: {fileID: 21300000, guid: 263b7f73ddd4248fba46cde8d5372efb, type: 3}
+    speaker: 0
+    text: "Renk o g\xFCnden sonra hi\xE7 beyaz kalmad\u0131. G\xFCnd\xFCzleri m\xFCzenin
+      en renkli heykeli oldu, geceleri Bilge'yle saklamba\xE7 oynad\u0131. SON. \u015Eimdi
+      s\u0131ra sende: Kalemlerini al ve kendi resmini yap!"

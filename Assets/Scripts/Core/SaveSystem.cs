@@ -71,6 +71,18 @@ namespace Renkalemun
         public bool fullscreen;
         /// <summary>Oyuncu ekran modunu kendisi sectiyse true (yoksa bilgisayar surumu tam ekran baslar).</summary>
         public bool displayChosen;
+        /// <summary>Ilk acilistaki "hos geldin, kaydol" penceresi gosterildi mi.</summary>
+        public bool welcomed;
+    }
+
+    /// <summary>Ziyaretci ekleme / ad degistirme sonucu.</summary>
+    public enum NameResult
+    {
+        Ok,
+        Empty,
+        Exists,
+        Same,
+        Full
     }
 
     /// <summary>
@@ -105,7 +117,7 @@ namespace Renkalemun
             }
             if (data == null) data = new SaveData();
             if (data.players == null) data.players = new List<PlayerProfile>();
-            if (data.players.Count == 0) data.players.Add(new PlayerProfile { name = "Oyuncu" });
+            if (data.players.Count == 0) data.players.Add(new PlayerProfile { name = DefaultName });
             if (Find(data.current) == null) data.current = data.players[0].name;
         }
 
@@ -137,38 +149,80 @@ namespace Renkalemun
             }
         }
 
-        /// <summary>Verilen isimde oyuncuyu secer; yoksa olusturur.</summary>
-        public static PlayerProfile SelectOrCreate(string name)
+        public const string DefaultName = "Oyuncu";
+        public const int MaxPlayers = 12;
+        public const int MaxNameLength = 14;
+
+        /// <summary>Hic oynamamis, varsayilan adli kayit mi (ilk kayitta yeni kayit acmak yerine buna isim verilir).</summary>
+        public static bool IsUnusedDefault(PlayerProfile p)
         {
-            name = Clean(name);
-            if (string.IsNullOrEmpty(name)) return Current;
-            var p = Find(name);
-            if (p == null)
-            {
-                p = new PlayerProfile { name = name };
-                Data.players.Add(p);
-            }
-            Data.current = p.name;
-            Save();
-            return p;
+            return p != null && p.name == DefaultName && p.levelsPlayed == 0 && p.PassedCount == 0
+                && p.badges.Count == 0 && p.questBonus == 0 && p.questsCompleted == 0;
         }
 
-        /// <summary>Su anki oyuncunun adini degistirir.</summary>
-        public static void RenameCurrent(string name)
+        /// <summary>Yeni ziyaretci ekler ve secer.</summary>
+        public static NameResult AddPlayer(string name)
         {
-            name = Clean(name);
-            if (string.IsNullOrEmpty(name)) return;
-            if (Find(name) != null) { SelectOrCreate(name); return; }
-            Current.name = name;
+            name = CleanName(name);
+            if (name.Length == 0) return NameResult.Empty;
+            if (Find(name) != null) return NameResult.Exists;
+            var cur = Current;
+            if (Data.players.Count == 1 && IsUnusedDefault(cur))
+            {
+                cur.name = name;
+                Data.current = name;
+                Save();
+                return NameResult.Ok;
+            }
+            if (Data.players.Count >= MaxPlayers) return NameResult.Full;
+            Data.players.Add(new PlayerProfile { name = name });
             Data.current = name;
             Save();
+            return NameResult.Ok;
         }
 
-        static string Clean(string name)
+        /// <summary>Su anki ziyaretcinin adini degistirir (ilerleme korunur).</summary>
+        public static NameResult RenameCurrent(string name)
+        {
+            name = CleanName(name);
+            if (name.Length == 0) return NameResult.Empty;
+            var cur = Current;
+            if (name == cur.name) return NameResult.Same;
+            var other = Find(name);
+            if (other != null && other != cur) return NameResult.Exists;
+            cur.name = name;
+            Data.current = name;
+            Save();
+            return NameResult.Ok;
+        }
+
+        public static bool SelectPlayer(string name)
+        {
+            var p = Find(name);
+            if (p == null) return false;
+            Data.current = p.name;
+            Save();
+            return true;
+        }
+
+        /// <summary>Ziyaretciyi siler. Son kalan ziyaretci silinemez.</summary>
+        public static bool DeletePlayer(string name)
+        {
+            var p = Find(name);
+            if (p == null || Data.players.Count <= 1) return false;
+            bool wasCurrent = p == Current;
+            Data.players.Remove(p);
+            if (wasCurrent || Find(Data.current) == null) Data.current = Data.players[0].name;
+            Save();
+            return true;
+        }
+
+        /// <summary>Bas/son bosluklari ve cift bosluklari temizler, en fazla 14 harf.</summary>
+        public static string CleanName(string name)
         {
             if (name == null) return "";
-            name = name.Trim();
-            if (name.Length > 14) name = name.Substring(0, 14);
+            name = System.Text.RegularExpressions.Regex.Replace(name.Trim(), @"\s+", " ");
+            if (name.Length > MaxNameLength) name = name.Substring(0, MaxNameLength).Trim();
             return name;
         }
 
@@ -202,7 +256,7 @@ namespace Renkalemun
         {
             bool music = Data.musicOn, sfx = Data.sfxOn;
             data = new SaveData();
-            data.players.Add(new PlayerProfile { name = "Oyuncu" });
+            data.players.Add(new PlayerProfile { name = DefaultName });
             data.musicOn = music;
             data.sfxOn = sfx;
             Save();

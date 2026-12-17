@@ -51,6 +51,8 @@ namespace Renkalemun
         [SerializeField] TextMeshProUGUI fullscreenLabel;
         [SerializeField] TextMeshProUGUI resetLabel;
         [SerializeField] TMP_InputField nameInput;
+        [SerializeField] TextMeshProUGUI profileMessage;
+        [SerializeField] TextMeshProUGUI profileSummary;
 
         [Header("Ayarlar")]
         public string menuMusic = "menu";
@@ -59,6 +61,9 @@ namespace Renkalemun
 
         RectTransform root;
         float resetArmed = -10f;
+        string deleteArmed;
+        float deleteArmedTime = -10f;
+        GameObject goodbye;
 
         static readonly Color Ink = Theme.Hex("2B2116");
         static readonly Color Brown = Theme.Hex("6B4A1E");
@@ -76,6 +81,13 @@ namespace Renkalemun
             CloseAll();
             ApplyVisitorPhoto();
             RefreshPlayer();
+            if (!SaveSystem.Data.welcomed)
+            {
+                SaveSystem.Data.welcomed = true;
+                SaveSystem.Save();
+                OpenProfile();
+                ProfileMessage("Müzeye hoş geldin! Adını yaz ve Yeni Ziyaretçi'ye dokun.", true);
+            }
         }
 
         /// <summary>
@@ -159,7 +171,34 @@ namespace Renkalemun
 
         public void QuitGame()
         {
-            Application.Quit();
+            // Tarayici sekmesi koddan kapatilamaz: web surumunde (ve editorde) veda ekrani acilir.
+            if (Application.platform == RuntimePlatform.WebGLPlayer || Application.isEditor) ShowGoodbye();
+            else Application.Quit();
+        }
+
+        void ShowGoodbye()
+        {
+            if (goodbye == null)
+            {
+                RectTransform content;
+                goodbye = UIFactory.MuseumModal(root, "VedaEkrani", new Vector2(640, 380), "Görüşmek Üzere!", CloseGoodbye, out content);
+                var text = UIFactory.Label(content,
+                    "Müze kapandı, Baykuş Bilge fenerini söndürdü.\nİlerlemen kaydedildi.\n\nOyunu kapatmak için tarayıcı sekmesini kapatabilirsin.",
+                    20, Ink, TextAlignmentOptions.Center, true);
+                UIFactory.Place(text.rectTransform, new Vector2(0, 0.3f), new Vector2(1, 1), new Vector2(20, 0), new Vector2(-20, -40));
+                var back = UIFactory.Button(content, "Müzeye Dön", Theme.Hex("0B5C40"), Color.white, 20, CloseGoodbye);
+                UIFactory.PlaceAt((RectTransform)back.transform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0, 24), new Vector2(240, 54));
+            }
+            if (Screen.fullScreen && Application.platform == RuntimePlatform.WebGLPlayer) Screen.fullScreen = false;
+            AudioListener.pause = true;
+            goodbye.SetActive(true);
+            goodbye.transform.SetAsLastSibling();
+        }
+
+        public void CloseGoodbye()
+        {
+            AudioListener.pause = false;
+            if (goodbye != null) goodbye.SetActive(false);
         }
 
         public void PlayStory()
@@ -225,23 +264,76 @@ namespace Renkalemun
 
         public void CreatePlayer()
         {
-            SaveSystem.SelectOrCreate(nameInput.text);
+            string name = SaveSystem.CleanName(nameInput.text);
+            var r = SaveSystem.AddPlayer(name);
+            if (r == NameResult.Ok)
+            {
+                nameInput.text = "";
+                ProfileMessage("Hoş geldin " + name + "! Ziyaretçi defterine kaydedildin.", true);
+                AudioManager.Sfx("sparkle", 0.6f);
+            }
+            else ProfileMessage(NameError(r, name), false);
             RefreshProfile();
             RefreshPlayer();
         }
 
         public void RenamePlayer()
         {
-            SaveSystem.RenameCurrent(nameInput.text);
+            string name = SaveSystem.CleanName(nameInput.text);
+            var r = SaveSystem.RenameCurrent(name);
+            if (r == NameResult.Ok)
+            {
+                nameInput.text = "";
+                ProfileMessage("Adın " + name + " olarak değişti. Puanların ve rozetlerin korundu.", true);
+            }
+            else ProfileMessage(NameError(r, name), false);
             RefreshProfile();
             RefreshPlayer();
         }
 
         public void SelectPlayer(string name)
         {
-            SaveSystem.SelectOrCreate(name);
+            if (SaveSystem.SelectPlayer(name)) ProfileMessage(name + " seçildi. İyi eğlenceler!", true);
+            deleteArmed = null;
             RefreshProfile();
             RefreshPlayer();
+        }
+
+        /// <summary>Ilk tiklamada onay ister, 3 saniye icinde ikinci tiklamada siler.</summary>
+        public void DeletePlayer(string name)
+        {
+            if (deleteArmed == name && Time.unscaledTime - deleteArmedTime < 3f)
+            {
+                deleteArmed = null;
+                if (SaveSystem.DeletePlayer(name)) ProfileMessage(name + " silindi.", true);
+            }
+            else
+            {
+                deleteArmed = name;
+                deleteArmedTime = Time.unscaledTime;
+                ProfileMessage(name + " silinsin mi? Onaylamak için tekrar dokun.", false);
+            }
+            RefreshProfile();
+            RefreshPlayer();
+        }
+
+        static string NameError(NameResult r, string name)
+        {
+            switch (r)
+            {
+                case NameResult.Empty: return "Önce kutuya bir isim yaz.";
+                case NameResult.Exists: return name + " adında bir ziyaretçi zaten var. Listeden seçebilirsin.";
+                case NameResult.Same: return "Bu zaten senin adın.";
+                case NameResult.Full: return "Defter doldu (en fazla " + SaveSystem.MaxPlayers + " ziyaretçi). Önce birini sil.";
+                default: return "";
+            }
+        }
+
+        void ProfileMessage(string text, bool ok)
+        {
+            if (profileMessage == null) return;
+            profileMessage.text = text;
+            profileMessage.color = ok ? Theme.Hex("0B5C40") : Theme.Hex("C0322E");
         }
 
         // ================================================================== yenileme
@@ -359,20 +451,28 @@ namespace Renkalemun
                 resetArmed = -10f;
                 RefreshSettings();
             }
+            if (deleteArmed != null && Time.unscaledTime - deleteArmedTime > 3f)
+            {
+                deleteArmed = null;
+                ProfileMessage("", true);
+                if (profilePanel != null && profilePanel.activeSelf) RefreshProfile();
+            }
         }
 
         void RefreshProfile()
         {
-            nameInput.text = SaveSystem.Current.name;
+            var cur = SaveSystem.Current;
+            int count = LevelDatabase.Instance != null ? LevelDatabase.Instance.Count : 0;
+            if (profileSummary != null)
+                profileSummary.text = "<b>" + cur.name + "</b>   " + cur.TotalScore + " puan · " + cur.TotalStars + " yıldız · "
+                    + cur.badges.Count + " rozet · " + cur.PassedCount + "/" + count + " tablo";
             Clear(profileList);
-            string current = SaveSystem.Current.name;
-            int k = 0;
+            bool canDelete = SaveSystem.Data.players.Count > 1;
             foreach (var p in SaveSystem.Data.players)
             {
-                if (k++ >= 12) break;
                 var row = Instantiate(playerRowPrefab, profileList, false);
                 row.name = "Oyuncu_" + UIFactory.Clean(p.name);
-                row.Setup(this, p.name, p.name == current);
+                row.Setup(this, p, p == cur, canDelete, p.name == deleteArmed);
             }
         }
 
@@ -484,8 +584,7 @@ namespace Renkalemun
             AddPencil(col, "Nasıl Oynanır?", Theme.Hex("1E8A4C"), new Vector2(370, 58), 23, OpenHowTo);
             AddPencil(col, "Hikaye", Theme.Hex("E8741E"), new Vector2(370, 58), 23, PlayStory);
             AddPencil(col, "Ayarlar", Theme.Hex("11807F"), new Vector2(370, 58), 23, OpenSettings);
-            var quit = AddPencil(col, "Çıkış", Theme.Hex("4A5058"), new Vector2(300, 50), 20, QuitGame);
-            quit.transform.parent.parent.gameObject.AddComponent<HideOnWebGL>();
+            AddPencil(col, "Çıkış", Theme.Hex("4A5058"), new Vector2(300, 50), 20, QuitGame);
         }
 
         Button AddPencil(Transform parent, string text, Color color, Vector2 size, float fontSize, UnityEngine.Events.UnityAction action)
@@ -708,28 +807,44 @@ namespace Renkalemun
         GameObject BuildProfilePanel()
         {
             RectTransform content;
-            var go = Panel("OyuncuPaneli", "Ziyaretçi", new Vector2(660, 520), out content);
-            var v = UIFactory.VLayout(content.gameObject, 0, 10);
+            var go = Panel("OyuncuPaneli", "Ziyaretçiler", new Vector2(760, 600), out content);
+            var v = UIFactory.VLayout(content.gameObject, 0, 8);
             v.padding = new RectOffset(10, 10, 14, 0);
-            UIFactory.Size(UIFactory.Label(content, "Ziyaretçi adı (en fazla 14 harf)", 16, Brown, TextAlignmentOptions.MidlineLeft, true), -1, 24);
-            nameInput = UIFactory.InputField(content, "Adını yaz...", 24);
-            UIFactory.Size(nameInput, -1, 56);
 
-            var row = UIFactory.Rect("Butonlar", content);
+            var sumBg = UIFactory.Panel(content, "SimdikiZiyaretci", Theme.Hex("F4E7D2"));
+            UIFactory.Size(sumBg.rectTransform, -1, 46);
+            profileSummary = UIFactory.Label(sumBg.transform, "Oyuncu", 17, Ink, TextAlignmentOptions.MidlineLeft);
+            profileSummary.name = "Ozet";
+            profileSummary.richText = true;
+            profileSummary.textWrappingMode = TextWrappingModes.NoWrap;
+            profileSummary.overflowMode = TextOverflowModes.Ellipsis;
+            UIFactory.Place(profileSummary.rectTransform, Vector2.zero, Vector2.one, new Vector2(16, 0), new Vector2(-16, 0));
+
+            UIFactory.Size(UIFactory.Label(content, "İsim (en fazla " + SaveSystem.MaxNameLength + " harf)", 15, Brown, TextAlignmentOptions.MidlineLeft, true), -1, 20);
+            var row = UIFactory.Rect("GirisSatiri", content);
             var hl = UIFactory.HLayout(row.gameObject, 0, 10);
-            hl.childForceExpandWidth = true;
-            UIFactory.Size(row, -1, 50);
-            UIFactory.Size(UIFactory.Button(row, "Yeni Ziyaretçi", Theme.Hex("D7262B"), Color.white, 18, CreatePlayer), -1, 50, 1);
-            UIFactory.Size(UIFactory.Button(row, "Adımı Değiştir", Theme.Hex("0B5C40"), Color.white, 18, RenamePlayer), -1, 50, 1);
+            hl.childForceExpandWidth = false;
+            hl.childControlWidth = true;
+            UIFactory.Size(row, -1, 52);
+            nameInput = UIFactory.InputField(row, "Adını yaz...", 22);
+            nameInput.characterLimit = SaveSystem.MaxNameLength;
+            UIFactory.Size(nameInput, -1, 52, 1);
+            UIFactory.Size(UIFactory.Button(row, "Yeni Ziyaretçi", Theme.Hex("D7262B"), Color.white, 17, CreatePlayer), 170, 52);
+            UIFactory.Size(UIFactory.Button(row, "Adımı Değiştir", Theme.Hex("0B5C40"), Color.white, 17, RenamePlayer), 170, 52);
 
-            UIFactory.Size(UIFactory.Label(content, "Kayıtlı ziyaretçiler (seçmek için dokun)", 16, Brown, TextAlignmentOptions.MidlineLeft, true), -1, 28);
+            profileMessage = UIFactory.Label(content, "", 15, Theme.Hex("0B5C40"), TextAlignmentOptions.MidlineLeft, true);
+            profileMessage.name = "Mesaj";
+            UIFactory.Size(profileMessage, -1, 22);
+
+            UIFactory.Size(UIFactory.Label(content, "Kayıtlı ziyaretçiler (seçmek için dokun)", 15, Brown, TextAlignmentOptions.MidlineLeft, true), -1, 22);
             profileList = UIFactory.Rect("Liste", content);
             var grid = profileList.gameObject.AddComponent<GridLayoutGroup>();
-            grid.cellSize = new Vector2(178, 48);
-            grid.spacing = new Vector2(10, 10);
+            grid.cellSize = new Vector2(320, 46);
+            grid.spacing = new Vector2(12, 6);
+            grid.childAlignment = TextAnchor.UpperCenter;
             grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
-            grid.constraintCount = 3;
-            UIFactory.Size(profileList, -1, 170, -1, 1);
+            grid.constraintCount = 2;
+            UIFactory.Size(profileList, -1, 6 * 46 + 5 * 6, -1, 1);
             return go;
         }
     }

@@ -956,12 +956,14 @@ namespace Renkalemun.EditorTools
 
         public static readonly string[][] Ending =
         {
-            new[] { "s_medal", "", "Gece boyunca Renk galerideki bütün tablolarda saklandı. Baykuş Bilge fenerini her köşeye tuttu, büyüteciyle tek tek baktı ama onu bir kez bile bulamadı." },
-            new[] { "s_medal", "bilge", "Hu hu! Yıllardır ebeyim, ilk kez yenildim! Bu altın fırça madalyası artık senin. Sen gerçek bir Renk Ustasısın." },
-            new[] { "s_medal", "kutu", "Aferin sana! Kalemlerimi hiç bu kadar güzel kullanan olmamıştı." },
-            new[] { "s_medal", "", "Pencereden ilk güneş ışıkları süzüldü. Renk kendine baktı: Üzerindeki her renk, saklandığı bir tablodan kalmıştı." },
-            new[] { "s_own", "renk", "Bembeyaz başladım ama şimdi her tablodan bir rengim var. Yarın gece yine oynayalım mı, Bilge?" },
-            new[] { "s_own", "", "O sabah müzeye gelen çocuklar atölyede yeni bir resim buldu. Köşesinde küçük bir imza vardı: Renk. Şimdi sıra sende: Kalemlerini al ve kendi resmini yap!" }
+            new[] { "s_medal", "", "Son tabloda da Bilge'nin büyüteci Renk'in üzerinden geçip gitti. Renk bütün gece on tabloda saklanmış, bir kez bile yakalanmamıştı." },
+            new[] { "s_medal", "bilge", "Hu hu! Yıllardır bu müzenin ebesiyim, ilk kez yenildim. Bu altın fırça madalyası artık senin. Sen gerçek bir Renk Ustasısın!" },
+            new[] { "s_medal", "renk", "Teşekkürler Bilge! Ama sabah olmak üzere. Müze açılınca ne olacağım? Yine atölyede unutulmuş beyaz bir manken mi?" },
+            new[] { "s_pencils", "kutu", "Artık beyaz değilsin ki! Saklandığın her tablodan üzerinde bir renk kaldı. O renkler artık senin. Onlarla ne yapacağına sen karar ver." },
+            new[] { "s_own", "", "Renk atölyeye koştu ve boş bir tuval aldı. Bu kez saklanmak için değil, kendini anlatmak için boyadı: ay ışığını, Bilge'nin fenerini ve on tablonun renklerini." },
+            new[] { "s_own", "bilge", "Gün doğuyor! Bu tablo ana salondaki boş duvara çok yakışır. Sen de yanında dur; artık bu müzenin bir parçasısın." },
+            new[] { "s_final", "", "Sabah kapılar açıldığında ziyaretçiler ana salonda iki yenilik gördü: duvarda Renk Ustası adlı bir tablo, kaidenin üstünde de rengarenk bir manken. Altındaki plakada tek kelime yazıyordu: RENK." },
+            new[] { "s_final", "", "Renk o günden sonra hiç beyaz kalmadı. Gündüzleri müzenin en renkli heykeli oldu, geceleri Bilge'yle saklambaç oynadı. SON. Şimdi sıra sende: Kalemlerini al ve kendi resmini yap!" }
         };
     }
 }
