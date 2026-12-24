@@ -81,13 +81,6 @@ namespace Renkalemun
             CloseAll();
             ApplyVisitorPhoto();
             RefreshPlayer();
-            if (!SaveSystem.Data.welcomed)
-            {
-                SaveSystem.Data.welcomed = true;
-                SaveSystem.Save();
-                OpenProfile();
-                ProfileMessage("Müzeye hoş geldin! Adını yaz ve Yeni Ziyaretçi'ye dokun.", true);
-            }
         }
 
         /// <summary>

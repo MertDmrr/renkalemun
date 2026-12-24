@@ -71,8 +71,6 @@ namespace Renkalemun
         public bool fullscreen;
         /// <summary>Oyuncu ekran modunu kendisi sectiyse true (yoksa bilgisayar surumu tam ekran baslar).</summary>
         public bool displayChosen;
-        /// <summary>Ilk acilistaki "hos geldin, kaydol" penceresi gosterildi mi.</summary>
-        public bool welcomed;
     }
 
     /// <summary>Ziyaretci ekleme / ad degistirme sonucu.</summary>
